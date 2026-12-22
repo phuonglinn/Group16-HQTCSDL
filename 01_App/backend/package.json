@@ -1,0 +1,17 @@
+{
+  "name": "group16-hqtcsdl-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js (Express + mssql) cho Hệ thống Quản lý Trung tâm Ngoại ngữ - Group 16 HQTCSDL K66 TLU",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mssql": "^11.0.1"
+  }
+}
